@@ -1,0 +1,9 @@
+下面我们来根据前端API接口定义来生成后端的接口定义。下面路径都在src/main/下
+
+每个resources/rnApi/下的ts都要对应生成一个XxxController.java,放到src/main/java/com/exampleaaa/exampleeee/application/controller/下。
+同样的在controller/impl下要生成XxxControllerImpl.java。
+
+Java应用层controller的写法，具体可以参考 UserController。
+所涉及的业务相关的数据结构叫做DTO，定义在model下，
+param/下存放接口的参数对象定义，注意，如果参数可以直接使用 model业务数据结构的情况下，无需定义param，直接用业务数据结构，如：someInterface(Request<List<XModel>> request);
+result/下存放接口的返回对象定义，注意，如果返回可以直接使用 model业务数据结构的情况下，无需定义result，直接使用业务数据结构。如Response<XModel>
