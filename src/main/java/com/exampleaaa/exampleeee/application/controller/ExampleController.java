@@ -1,8 +1,8 @@
 package com.exampleaaa.exampleeee.application.controller;
 
-import com.magicvector.common.application.annotation.user.Public;
-import com.magicvector.common.application.model.Request;
-import com.magicvector.common.application.model.Response;
+import cn.magicvector.common.application.annotation.user.Public;
+import cn.magicvector.common.application.model.Request;
+import cn.magicvector.common.application.model.Response;
 import io.swagger.annotations.ApiOperation;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;

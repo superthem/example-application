@@ -1,8 +1,8 @@
-package com.magicvector.seller.application.controller.impl;
- 
-import com.magicvector.common.application.model.Request;
-import com.magicvector.common.application.model.Response;
-import com.magicvector.common.rest.annotation.SwaggerModule; 
+package com.exampleaaa.exampleeee.application.controller.impl;
+
+import cn.magicvector.common.application.model.Request;
+import cn.magicvector.common.application.model.Response;
+import cn.magicvector.common.rest.annotation.SwaggerModule;
 import com.exampleaaa.exampleeee.application.controller.ExampleController;
 import lombok.Data;
 import lombok.extern.slf4j.Slf4j; 

@@ -4,36 +4,26 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>com.magicvector</groupId>
+        <groupId>cn.magicvector.magicvector</groupId>
         <artifactId>magic-parent</artifactId>
-        <version>1.0.1-SNAPSHOT</version>
+        <version>1.0.4</version>
     </parent>
     <properties>
         <java.version>1.8</java.version>
         <magic.vector.version>1.0.1-SNAPSHOT</magic.vector.version>
     </properties>
-    <groupId>com.magicvector.seller</groupId>
+    <groupId>com.exampleaaa</groupId>
     <artifactId>exampleeee-application</artifactId>
     <version>1.0.0-SNAPSHOT</version>
 
     <dependencies>
          <dependency>
-            <groupId>com.magicvector</groupId>
+            <groupId>cn.magicvector.magicvector</groupId>
             <artifactId>application-common</artifactId>
          </dependency>
     </dependencies>
 
     <repositories>
-        <repository>
-            <id>magicvector-maven-snapshots</id>
-            <url>https://magicvector.cn</url>
-            <releases>
-                <enabled>false</enabled> <!-- 快照库关闭发布版 -->
-            </releases>
-            <snapshots>
-                <enabled>true</enabled>
-            </snapshots>
-        </repository>
         <repository>
             <id>jitpack.io</id>
             <url>https://jitpack.io</url>
@@ -51,6 +41,4 @@
             </plugin>
         </plugins>
     </build>
-
-
 </project>

@@ -1,9 +1,9 @@
 #env:all
-magic.vector.base.package=com.magicvector.buyer
-swagger.scan.base.package=com.magicvector.buyer.controller
-#magic.vector.redis.host=
-#magic.vector.redis.port=
-#magic.vector.redis.password=
+mv.base.package=com.exampleaaa.application
+swagger.scan.base.package=com.exampleaaa.application.controller
+#mv.redis.host=
+#mv.redis.port=
+#mv.redis.password=
 server.port=10091
 
 logging.level.feign=DEBUG

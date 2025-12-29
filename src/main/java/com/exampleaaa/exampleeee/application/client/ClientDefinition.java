@@ -1,4 +1,4 @@
-package com.magicvector.seller.application.client;
+package com.exampleaaa.exampleeee.application.client;
 
 import com.github.tbwork.anole.loader.Anole; 
 import org.springframework.cloud.openfeign.FeignClient;
