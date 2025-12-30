@@ -1,6 +1,6 @@
 #env:all
-mv.base.package=com.exampleaaa.application
-swagger.scan.base.package=com.exampleaaa.application.controller
+mv.base.package=com.exampleaaa.exampleeee.application
+swagger.scan.base.package=com.exampleaaa.exampleeee.application.controller
 #mv.redis.host=
 #mv.redis.port=
 #mv.redis.password=
